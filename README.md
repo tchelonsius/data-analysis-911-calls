@@ -6,6 +6,7 @@ csv was provided by [Kaggle](https://www.kaggle.com/mchirico/montcoalert).
 
 The tools I used were traditional Python Data Science libraries, like numpy, pandas, matplotlib and seaborn.
 
+Here are two examples:
 
 <img src="img1.png" alt="image" style="width:600px;"/>
 <img src="img2.png" alt="image" style="width:600px;"/>
